@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Cinzel", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-[#E4E3E0] antialiased;
+  }
+}
+
+@layer components {
+  .lords-gold-gradient {
+    background: linear-gradient(to bottom, #fde68a, #d97706, #92400e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .lords-border {
+    border: 1px solid transparent;
+    background: linear-gradient(#111, #111) padding-box,
+                linear-gradient(to bottom, #d97706, #78350f) border-box;
+  }
+
+  .lords-card {
+    @apply bg-[#0a0a0a] border border-[#d97706]/20 shadow-[0_0_15px_rgba(217,119,6,0.05)];
+  }
+
+  .italic-serif {
+    @apply font-display italic;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    @apply bg-black;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-[#d97706]/30 rounded-full hover:bg-[#d97706]/50 transition-colors;
+  }
+}

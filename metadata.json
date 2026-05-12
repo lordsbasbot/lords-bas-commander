@@ -1,0 +1,6 @@
+{
+  "name": "Lords Bas Commander",
+  "description": "Central de comando para bots do Lords Mobile. Envie ordens em tempo real para o seu servidor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
